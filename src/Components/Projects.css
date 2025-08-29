@@ -1,0 +1,50 @@
+.projects-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000000, #0d1b2a);
+  color: #fff;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+
+.neon-text {
+  color: #094c50ff;
+  text-shadow: 0 0 5px #00bfff, 0 0 10px #00bfff, 0 0 20px #00bfff;
+}
+
+.project-card {
+  background: #121212;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 255, 255, 0.4);
+}
+
+.project-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn-primary {
+  background-color: #00bfff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #009acd;
+}
+
+.btn-outline-light {
+  border: 1px solid #00bfff;
+  color: #00bfff;
+}
+
+.btn-outline-light:hover {
+  background-color: #00bfff;
+  color: #000;
+}

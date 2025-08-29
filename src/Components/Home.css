@@ -1,0 +1,77 @@
+/* Home Section */
+.home-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #000000, #0d1b2a);
+  color: #ffffff;
+  padding: 50px 0;
+}
+
+/* Headline */
+.home-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.home-section h1 span {
+  color: #0dcaf0; /* highlight name */
+}
+
+/* Subtitle / Lead */
+.home-section p.lead {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #c9d6df;
+}
+
+/* Buttons */
+.home-section .btn-primary {
+  background: #0dcaf0;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.home-section .btn-primary:hover {
+  background: #09a7d1;
+  transform: scale(1.05);
+}
+
+.home-section .btn-outline-light {
+  border: 2px solid #ffffff;
+  transition: all 0.3s ease-in-out;
+}
+
+.home-section .btn-outline-light:hover {
+  background: #ffffff;
+  color: #0d1b2a;
+  transform: scale(1.05);
+}
+
+/* Profile Image */
+.home-section img {
+  max-width: 300px;
+  border: 4px solid #0dcaf0;
+  border-radius: 50%;
+  box-shadow: 0 8px 20px rgba(13, 202, 240, 0.5);
+  transition: transform 0.3s ease-in-out;
+}
+
+.home-section img:hover {
+  transform: scale(1.08) rotate(2deg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-section h1 {
+    font-size: 2.2rem;
+  }
+  .home-section p.lead {
+    font-size: 1rem;
+  }
+  .home-section img {
+    max-width: 220px;
+  }
+}

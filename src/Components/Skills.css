@@ -1,0 +1,33 @@
+.skills-section,
+.experience-section,
+.education-section {
+  background-color: #0a0a0a;
+  color: #fff;
+}
+
+.neon-text {
+  color: #00bfff;
+  text-shadow: 0 0 5px #00bfff, 0 0 10px #00bfff, 0 0 20px #00bfff;
+}
+
+.skill-card,
+.experience-card,
+.education-card {
+  background: #121212;
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover,
+.experience-card:hover,
+.education-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 255, 255, 0.4);
+}
+
+.skill-icon {
+  font-size: 2.5rem;
+  color: #00bfff;
+  margin-bottom: 15px;
+}
